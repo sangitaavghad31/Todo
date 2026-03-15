@@ -9,7 +9,9 @@
   <title>Document</title>
   
 </head>
-  <form onsubmit="handleFormSubmit(event)">
+<body>
+  <div class="parent">
+    <form onsubmit="handleFormSubmit(event)">
     <div class="container">
         <label for="toDo">To Do</label>
         <input type="text" name="toDo" id="toDo" />
@@ -27,6 +29,9 @@
     <h2> Done Item</h2>;
     <ul id="doneList"></ul>
   </div>
+
+  </div>
+  
 </body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.5.1/axios.min.js"></script>
 <script src="index.js"></script>

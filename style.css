@@ -1,76 +1,94 @@
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-body {
+/* Page gradient */
+body{
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f8;
-    padding: 30px;
+    height:100vh;
+    background: linear-gradient(to right, orange, lightblue);
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
-.container {
-    background: white;
-    padding: 20px;
-    width: 350px;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    margin-bottom: 20px;
+/* Parent wrapper */
+.parent{
+    display:flex;
+    flex-direction:column;
+    width:70%;
 }
 
-label {
-    display: block;
-    margin-top: 10px;
-    font-weight: bold;
+/* Form container */
+.container{
+    background:white;
+    padding:20px;
+    width:350px;
+    border-radius:8px;
+    margin-bottom:20px;
 }
 
-input {
-    width: 100%;
-    padding: 8px;
-    margin-top: 5px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+/* Labels */
+label{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+    background:white;
 }
 
-button {
-    margin-top: 12px;
-    padding: 8px 14px;
-    border: none;
-    border-radius: 4px;
-    background-color: #007bff;
-    color: white;
-    cursor: pointer;
-    font-size: 14px;
+/* Inputs */
+input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    background:white;
 }
 
-button:hover {
-    background-color: #0056b3;
+/* Button */
+button{
+    margin-top:12px;
+    padding:8px 14px;
+    border:none;
+    border-radius:4px;
+    background:blue;
+    color:white;
+    cursor:pointer;
+    font-size:14px;
 }
 
-ul {
-    list-style: none;
-    margin-top: 10px;
+button:hover{
+    background:lightblue;
 }
 
-li {
-    background: white;
-    padding: 10px;
-    margin-bottom: 8px;
-    border-radius: 6px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+/* Lists */
+ul{
+    list-style:none;
+    margin-top:10px;
 }
 
-li button {
-    margin-left: 8px;
-    padding: 5px 10px;
-    font-size: 12px;
+/* List items */
+li{
+    background:white;
+    padding:10px;
+    margin-bottom:8px;
+    border-radius:6px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
-#doneList li {
-    background: #d4edda;
+/* Buttons inside list */
+li button{
+    margin-left:8px;
+    padding:5px 10px;
+    font-size:14px;
+}
+
+/* Done items */
+#doneList li{
+    background:#d4edda;
 }
