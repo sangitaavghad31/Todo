@@ -1,13 +1,13 @@
 
 function init(){
-document.addEventListener("DOMContentLoaded",()=>{
-    axios.get("https://crudcrud.com/api/551229ddca7c4611a864df58bccc7d9b/ToDo")
-    .then((res)=>{
-        res.data.forEach(result=>{
-            displayList(result._id, result.toDo, result.description);
+    document.addEventListener("DOMContentLoaded",()=>{
+        axios.get("https://crudcrud.com/api/551229ddca7c4611a864df58bccc7d9b/ToDo")
+        .then((res)=>{
+            res.data.forEach(result=>{
+                displayList(result._id, result.toDo, result.description);
+            })
         })
     })
-})
 }
 init();
 function handleFormSubmit(event){
@@ -52,6 +52,7 @@ function handleFormSubmit(event){
     event.target.toDo.value="";
     event.target.description.value="";
 }
+
 function addToList(toDo, description){
     axios.post("https://crudcrud.com/api/551229ddca7c4611a864df58bccc7d9b/ToDo",{
         toDo,
