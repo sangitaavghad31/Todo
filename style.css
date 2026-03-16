@@ -25,7 +25,7 @@ body{
 .container{
     background:white;
     padding:20px;
-    width:350px;
+    width:100%;
     border-radius:8px;
     margin-bottom:20px;
 }
@@ -90,5 +90,5 @@ li button{
 
 /* Done items */
 #doneList li{
-    background:#d4edda;
+    background: white;
 }
